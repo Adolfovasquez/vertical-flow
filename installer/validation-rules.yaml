@@ -1,0 +1,80 @@
+---
+id: INSTALLER-VALIDATION-0001
+title: VerticalFlow Bootstrap Validation Rules
+owner: Engineering
+status: Approved
+version: 1.0.0
+created: 2026-08-02
+updated: 2026-08-02
+---
+
+validation:
+
+  structure:
+
+    required:
+      - all_manifest_directories_exist
+      - all_manifest_files_exist
+
+
+  metadata:
+
+    required_fields:
+
+      - id
+      - title
+      - owner
+      - status
+      - version
+
+    rules:
+
+      - every_document_requires_unique_id
+      - every_document_requires_owner
+      - every_document_requires_version
+
+
+  templates:
+
+    rules:
+
+      - every_document_type_requires_template
+      - template_must_exist_before_generation
+
+
+  references:
+
+    rules:
+
+      - no_broken_document_links
+      - no_missing_dependencies
+
+
+  quality:
+
+    rules:
+
+      - no_empty_markdown_files
+      - no_duplicate_filenames
+      - no_duplicate_document_ids
+
+
+  execution:
+
+    stop_conditions:
+
+      - missing_required_file
+      - missing_template
+      - invalid_manifest
+      - validation_failure
+
+
+success_conditions:
+
+  - repository_structure_valid
+
+  - all_documents_generated
+
+  - metadata_validation_passed
+
+  - reference_validation_passed

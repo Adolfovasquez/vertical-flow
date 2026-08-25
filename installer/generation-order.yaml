@@ -1,0 +1,71 @@
+---
+id: INSTALLER-GENERATION-ORDER-0001
+title: VerticalFlow Bootstrap Generation Order
+owner: Engineering
+status: Approved
+version: 1.0.0
+created: 2026-08-02
+updated: 2026-08-02
+---
+
+execution_order:
+
+  - step: 1
+    name: validate_environment
+    description: >
+      Validate that required bootstrap files exist before execution.
+    required_inputs:
+      - AI_EXECUTION_PROTOCOL.md
+      - PROJECT_MANIFEST.md
+      - BOOTSTRAP_PROJECT.md
+      - installer/bootstrap-agent.md
+
+  - step: 2
+    name: load_configuration
+    description: >
+      Load all installer configuration files.
+    required_inputs:
+      - installer/directory-map.yaml
+      - installer/template-map.yaml
+      - installer/manifest.yaml
+      - installer/validation-rules.yaml
+
+  - step: 3
+    name: create_directories
+    description: >
+      Create the repository structure defined in directory-map.yaml.
+
+  - step: 4
+    name: validate_templates
+    description: >
+      Confirm every required template exists before document generation.
+
+  - step: 5
+    name: generate_documents
+    description: >
+      Generate every document defined in manifest.yaml using assigned templates.
+
+  - step: 6
+    name: generate_indexes
+    description: >
+      Create INDEX.md files for generated documentation directories.
+
+  - step: 7
+    name: validate_repository
+    description: >
+      Execute all validation rules.
+
+  - step: 8
+    name: generate_report
+    description: >
+      Produce final bootstrap execution report.
+
+execution_rules:
+
+  sequential_execution: true
+
+  allow_parallel_execution: false
+
+  stop_on_failure: true
+
+  allow_missing_dependencies: false

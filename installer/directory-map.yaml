@@ -1,0 +1,87 @@
+---
+id: INSTALLER-DIRECTORY-MAP-0001
+title: VerticalFlow Directory Structure
+owner: Engineering
+status: Approved
+version: 1.0.0
+created: 2026-08-02
+updated: 2026-08-02
+---
+
+directories:
+
+  - path: installer
+    purpose: >
+      Contains bootstrap execution definitions and configuration files.
+
+  - path: templates
+    purpose: >
+      Contains reusable document templates.
+
+  - path: agents
+    purpose: >
+      Contains AI agent role definitions.
+
+  - path: docs
+    purpose: >
+      Contains the complete Product Specification Repository.
+
+  - path: docs/00-project-charter
+    purpose: >
+      Contains product vision, mission and strategic definition.
+
+  - path: docs/01-market-research
+    purpose: >
+      Contains market analysis and commercial research.
+
+  - path: docs/02-product
+    purpose: >
+      Contains product requirements and user specifications.
+
+  - path: docs/03-domain
+    purpose: >
+      Contains domain models and business concepts.
+
+  - path: docs/04-architecture
+    purpose: >
+      Contains technical architecture specifications.
+
+  - path: docs/05-engineering
+    purpose: >
+      Contains engineering standards and development rules.
+
+  - path: docs/06-security
+    purpose: >
+      Contains security specifications and controls.
+
+  - path: docs/07-testing
+    purpose: >
+      Contains testing strategy and quality specifications.
+
+  - path: docs/08-devops
+    purpose: >
+      Contains deployment and operational specifications.
+
+  - path: docs/09-ai
+    purpose: >
+      Contains AI development standards and agent guidelines.
+
+  - path: docs/10-roadmap
+    purpose: >
+      Contains product evolution planning.
+
+  - path: docs/11-verticals
+    purpose: >
+      Contains specifications for industry-specific products.
+
+  - path: core
+    purpose: >
+      Reserved for future reusable platform implementation.
+
+  - path: sdk
+    purpose: >
+      Reserved for future Vertical SDK implementation.
+
+  - path: verticals
+    purpose: >
+      Reserved for future industry-specific implementations.

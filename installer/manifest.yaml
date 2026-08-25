@@ -1,0 +1,338 @@
+bootstrap:
+
+  version: 1.0.0
+
+  generator:
+    name: VerticalFlow Bootstrap Engine
+    mode: specification_only
+
+  output:
+    root: docs
+
+---
+id: INSTALLER-MANIFEST-0001
+title: VerticalFlow Repository Manifest
+owner: Engineering
+status: Approved
+version: 1.0.0
+created: 2026-08-02
+updated: 2026-08-02
+---
+
+project:
+
+  name: VerticalFlow
+
+  specification_repository:
+    version: 1.0.0
+
+
+documents:
+
+
+# =====================================
+# PROJECT CHARTER
+# =====================================
+
+- path: docs/00-project-charter/README.md
+  type: project_charter
+  owner: Product
+
+- path: docs/00-project-charter/vision.md
+  type: project_charter
+  owner: Product
+
+- path: docs/00-project-charter/mission.md
+  type: project_charter
+  owner: Product
+
+- path: docs/00-project-charter/product-goals.md
+  type: project_charter
+  owner: Product
+
+- path: docs/00-project-charter/success-metrics.md
+  type: project_charter
+  owner: Product
+
+- path: docs/00-project-charter/constraints.md
+  type: project_charter
+  owner: Product
+
+- path: docs/00-project-charter/glossary.md
+  type: project_charter
+  owner: Product
+
+
+# =====================================
+# MARKET RESEARCH
+# =====================================
+
+- path: docs/01-market-research/README.md
+  type: market_research
+  owner: Product
+
+- path: docs/01-market-research/industry-analysis.md
+  type: market_research
+  owner: Product
+
+- path: docs/01-market-research/target-market.md
+  type: market_research
+  owner: Product
+
+- path: docs/01-market-research/ideal-customer-profile.md
+  type: market_research
+  owner: Product
+
+- path: docs/01-market-research/competitors.md
+  type: market_research
+  owner: Product
+
+- path: docs/01-market-research/pricing.md
+  type: market_research
+  owner: Product
+
+- path: docs/01-market-research/positioning.md
+  type: market_research
+  owner: Product
+
+
+# =====================================
+# PRODUCT
+# =====================================
+
+- path: docs/02-product/README.md
+  type: product
+  owner: Product
+
+- path: docs/02-product/product-scope.md
+  type: product
+  owner: Product
+
+- path: docs/02-product/product-principles.md
+  type: product
+  owner: Product
+
+- path: docs/02-product/personas.md
+  type: product
+  owner: Product
+
+- path: docs/02-product/use-cases.md
+  type: product
+  owner: Product
+
+- path: docs/02-product/user-stories.md
+  type: product
+  owner: Product
+
+- path: docs/02-product/functional-requirements.md
+  type: product
+  owner: Product
+
+- path: docs/02-product/non-functional-requirements.md
+  type: product
+  owner: Product
+
+
+# =====================================
+# DOMAIN
+# =====================================
+
+- path: docs/03-domain/README.md
+  type: domain
+  owner: Domain
+
+- path: docs/03-domain/universal-domain.md
+  type: domain
+  owner: Domain
+
+- path: docs/03-domain/organization.md
+  type: domain
+  owner: Domain
+
+- path: docs/03-domain/user.md
+  type: domain
+  owner: Domain
+
+- path: docs/03-domain/role.md
+  type: domain
+  owner: Domain
+
+- path: docs/03-domain/permission.md
+  type: domain
+  owner: Domain
+
+- path: docs/03-domain/task.md
+  type: domain
+  owner: Domain
+
+- path: docs/03-domain/issue.md
+  type: domain
+  owner: Domain
+
+- path: docs/03-domain/workflow.md
+  type: domain
+  owner: Domain
+
+- path: docs/03-domain/document.md
+  type: domain
+  owner: Domain
+
+- path: docs/03-domain/asset.md
+  type: domain
+  owner: Domain
+
+
+# =====================================
+# ARCHITECTURE
+# =====================================
+
+- path: docs/04-architecture/README.md
+  type: architecture
+  owner: Architecture
+
+- path: docs/04-architecture/system-overview.md
+  type: architecture
+  owner: Architecture
+
+- path: docs/04-architecture/module-boundaries.md
+  type: architecture
+  owner: Architecture
+
+- path: docs/04-architecture/database.md
+  type: architecture
+  owner: Architecture
+
+- path: docs/04-architecture/api-design.md
+  type: architecture
+  owner: Architecture
+
+- path: docs/04-architecture/security.md
+  type: architecture
+  owner: Architecture
+
+
+# =====================================
+# ENGINEERING
+# =====================================
+
+- path: docs/05-engineering/README.md
+  type: engineering
+  owner: Engineering
+
+- path: docs/05-engineering/coding-standards.md
+  type: engineering
+  owner: Engineering
+
+- path: docs/05-engineering/git-workflow.md
+  type: engineering
+  owner: Engineering
+
+- path: docs/05-engineering/code-review.md
+  type: engineering
+  owner: Engineering
+
+- path: docs/05-engineering/testing-standards.md
+  type: engineering
+  owner: Engineering
+
+
+# =====================================
+# SECURITY
+# =====================================
+
+- path: docs/06-security/README.md
+  type: security
+  owner: Security
+
+- path: docs/06-security/security-principles.md
+  type: security
+  owner: Security
+
+- path: docs/06-security/authentication.md
+  type: security
+  owner: Security
+
+- path: docs/06-security/authorization.md
+  type: security
+  owner: Security
+
+- path: docs/06-security/audit.md
+  type: security
+  owner: Security
+
+
+# =====================================
+# TESTING
+# =====================================
+
+- path: docs/07-testing/README.md
+  type: testing
+  owner: QA
+
+- path: docs/07-testing/testing-strategy.md
+  type: testing
+  owner: QA
+
+- path: docs/07-testing/test-levels.md
+  type: testing
+  owner: QA
+
+- path: docs/07-testing/quality-gates.md
+  type: testing
+  owner: QA
+
+
+# =====================================
+# DEVOPS
+# =====================================
+
+- path: docs/08-devops/README.md
+  type: devops
+  owner: DevOps
+
+- path: docs/08-devops/environments.md
+  type: devops
+  owner: DevOps
+
+- path: docs/08-devops/deployment.md
+  type: devops
+  owner: DevOps
+
+
+# =====================================
+# AI
+# =====================================
+
+- path: docs/09-ai/README.md
+  type: ai
+  owner: AI Engineering
+
+- path: docs/09-ai/agent-guidelines.md
+  type: ai
+  owner: AI Engineering
+
+- path: docs/09-ai/prompt-standards.md
+  type: ai
+  owner: AI Engineering
+
+
+# =====================================
+# ROADMAP
+# =====================================
+
+- path: docs/10-roadmap/README.md
+  type: roadmap
+  owner: Product
+
+- path: docs/10-roadmap/product-roadmap.md
+  type: roadmap
+  owner: Product
+
+
+# =====================================
+# VERTICALS
+# =====================================
+
+- path: docs/11-verticals/README.md
+  type: vertical
+  owner: Product

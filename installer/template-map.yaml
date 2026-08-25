@@ -1,0 +1,71 @@
+---
+id: INSTALLER-TEMPLATE-MAP-0001
+title: VerticalFlow Template Mapping
+owner: Engineering
+status: Approved
+version: 1.0.0
+created: 2026-08-02
+updated: 2026-08-02
+---
+
+template_mapping:
+
+  project_charter:
+    template: templates/project-charter.tpl.md
+    purpose: >
+      Documents defining product vision, mission and strategic foundations.
+
+  market_research:
+    template: templates/market-research.tpl.md
+    purpose: >
+      Documents defining market analysis and commercial opportunities.
+
+  product:
+    template: templates/product.tpl.md
+    purpose: >
+      Documents defining product requirements, users and capabilities.
+
+  domain:
+    template: templates/domain.tpl.md
+    purpose: >
+      Documents defining business entities, concepts and domain rules.
+
+  architecture:
+    template: templates/architecture.tpl.md
+    purpose: >
+      Documents defining technical architecture decisions and structures.
+
+  engineering:
+    template: templates/engineering.tpl.md
+    purpose: >
+      Documents defining software engineering standards.
+
+  security:
+    template: templates/security.tpl.md
+    purpose: >
+      Documents defining security requirements and controls.
+
+  testing:
+    template: templates/testing.tpl.md
+    purpose: >
+      Documents defining quality assurance and validation strategies.
+
+  devops:
+    template: templates/devops.tpl.md
+    purpose: >
+      Documents defining deployment, infrastructure and operations.
+
+  ai:
+    template: templates/ai.tpl.md
+    purpose: >
+      Documents defining AI agent behavior and development standards.
+
+  roadmap:
+    template: templates/roadmap.tpl.md
+    purpose: >
+      Documents defining product evolution and delivery phases.
+
+  vertical:
+    template: templates/vertical.tpl.md
+    purpose: >
+      Documents defining industry-specific product specifications.
